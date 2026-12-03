@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="184" height="276" viewBox="0 0 184 276">
+<defs><linearGradient id="p" x2="0" y2="1"><stop stop-color="#22251f"/><stop offset="1" stop-color="#0b0e0d"/></linearGradient><linearGradient id="g"><stop stop-color="#c48d31"/><stop offset="1" stop-color="#f1d27d"/></linearGradient></defs>
+<g><rect width="184" height="276" rx="12" fill="url(#p)" stroke="#3d985e"/><text x="16" y="32" fill="#6bd58c" font-size="12" letter-spacing="2">03 / INSTRUMENT</text><text x="16" y="62" fill="#f4eddd" font-size="19" font-weight="bold">DUB SIREN</text><circle cx="92" cy="141" r="53" fill="#101d14" stroke="#48a766" stroke-width="2"/><circle cx="92" cy="141" r="35" fill="none" stroke="#d2b75d" stroke-width="3"/><path d="M92 141L121 111" stroke="#e7c76e" stroke-width="4"/><text x="16" y="235" fill="#aaa38f" font-size="12">Playable siren voice</text><text x="16" y="254" fill="#aaa38f" font-size="12">Modes · pitch · performance</text></g>
+</svg>
