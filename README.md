@@ -24,7 +24,18 @@ The audio work draws on the physical character of classic studio equipment — d
 
 ## Featured projects
 
-<img src="assets/featured-projects.svg" alt="Illustrated Echolivity featured audio projects" width="100%">
+<table>
+<tr>
+<td align="center" width="33%"><a href="https://github.com/Echolivity/tubby-filter"><img src="assets/featured-tubby-filter.svg" alt="Tubby Filter — stepped dub high-pass" width="100%"></a></td>
+<td align="center" width="33%"><a href="https://github.com/Echolivity/echolivity-sdd-3000"><img src="assets/featured-sdd-3000.svg" alt="SDD-3000 — digital delay" width="100%"></a></td>
+<td align="center" width="33%"><a href="https://github.com/Echolivity/echolivity-dub-siren"><img src="assets/featured-dub-siren.svg" alt="Dub Siren — playable siren instrument" width="100%"></a></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="https://github.com/Echolivity/twin-phasor-76"><img src="assets/featured-twin-phasor.svg" alt="Twin Phasor 76 — dual phaser" width="100%"></a></td>
+<td align="center" width="33%"><a href="https://github.com/Echolivity/echolivity-ep3"><img src="assets/featured-ep-3.svg" alt="EP-3 — tape echo" width="100%"></a></td>
+<td align="center" width="33%"><a href="https://github.com/Echolivity/analogue-filters-suite"><img src="assets/featured-filter-suite.svg" alt="Filter Suite — analogue-inspired processing" width="100%"></a></td>
+</tr>
+</table>
 
 | Project | What it does |
 |---|---|
