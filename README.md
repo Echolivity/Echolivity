@@ -2,15 +2,13 @@
 
 <div align="center">
 
-# ECHOLIVITY
+<img src="assets/echolivity-banner.svg" alt="Echolivity — Audio, DSP, tools and open source" width="100%">
 
 ### Independent software for sound, signal and music libraries.
 
 **Audio tools · DSP experiments · Practical utilities**
 
-[GitHub](https://github.com/Echolivity) · [Repositories](https://github.com/orgs/Echolivity/repositories)
-
-<br>
+[GitHub](https://github.com/Echolivity) · [All repositories](https://github.com/orgs/Echolivity/repositories)
 
 *Built with curiosity. Tested with intent. Made to be used.*
 
@@ -25,6 +23,8 @@ Echolivity is an independent software workshop focused on playable audio tools, 
 The audio work draws on the physical character of classic studio equipment — delay lines, feedback paths, filters, modulation and performance controls — without pretending that a software instrument is a component-level hardware clone.
 
 ## Featured projects
+
+<img src="assets/featured-projects.svg" alt="Illustrated Echolivity featured audio projects" width="100%">
 
 | Project | What it does |
 |---|---|
